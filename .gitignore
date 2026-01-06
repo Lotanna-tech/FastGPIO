@@ -1,0 +1,25 @@
+# Arduino IDE build files
+*.elf
+*.hex
+*.bin
+*.eep
+*.map
+*.elf.dep
+*.d
+*.o
+
+# PlatformIO build folder (if you ever use PlatformIO)
+.build/
+.pio/
+
+# Backup / temporary files
+*~
+*.tmp
+*.swp
+
+# VS Code / editor settings
+.vscode/
+.idea/
+
+# MacOS
+.DS_Store
